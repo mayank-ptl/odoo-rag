@@ -75,8 +75,8 @@ uses by default: `llama3.2:3b` writes the answers and `nomic-embed-text` builds 
 #### Option A: install script (Linux)
 
 ```bash
-git clone -b 20.0 https://github.com/mayank-ptl/rag_pdf_chat.git
-cd rag_pdf_chat/rag_pdf_chat
+git clone -b 20.0 https://github.com/mayank-ptl/odoo-rag.git
+cd odoo-rag/rag_pdf_chat
 ./scripts/install_ollama.sh                 # Ollama on the same machine as Odoo
 # or
 ./scripts/install_ollama.sh --listen-all    # Ollama on a dedicated (GPU) server
@@ -118,8 +118,8 @@ See [docs/INSTALL_OLLAMA.md](docs/INSTALL_OLLAMA.md) for macOS, Windows, GPU siz
 ### 2. Install the Odoo module
 
 ```bash
-git clone -b 20.0 https://github.com/mayank-ptl/rag_pdf_chat.git    # skip if you already cloned it in step 1
-cd rag_pdf_chat
+git clone -b 20.0 https://github.com/mayank-ptl/odoo-rag.git    # skip if you already cloned it in step 1
+cd odoo-rag
 
 # the module is the "rag_pdf_chat" folder inside the repository:
 # add the cloned repository to your addons path, or copy the module folder into one
